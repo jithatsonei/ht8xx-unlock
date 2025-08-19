@@ -1,0 +1,640 @@
+bootrom v2.0
+ * trying primary boot device ...
+     * checking preloader at 0x00000000... ok
+Bootastic v1.2.6.1-rc2-00004-gb1bfccc-dirty
+Found a valid GS uboot image
+Using uboot partition image
+
+
+U-Boot dvf99 v1.2.6.1-rc2 2012.04.01 (Feb 09 2015 - 13:19:47) evb9918-ht
+
+CPU:   DVF99 (rev 16/2: BBC): 400 MHz (CSS@400, PCLK@133)
+BOARD: evb9918-ht
+MEM:   SDRAM
+DRAM:  32 MiB
+WARNING: Caches not enabled
+Flash: 16 MiB
+*** Warning - bad CRC, using default environment
+
+In:    serial
+Out:   serial
+Err:   serial
+Net:   RMII, gmac0@100Mbps
+Hit Esc key to stop autoboot:  0
+Checking core partition...
+Checking base partition...
+Checking prog partition...
+Checking core2 partition...
+Checking base2 partition...
+Checking prog2 partition...
+Core version=1.0.0.18 Base version=1.0.0.23 Prog version=1.0.0.24 Compatible with core 1.0.0.18 and base 1.0.0.23, Provision Counter=2
+Core2 version=1.0.0.19 Base2 version=1.0.0.24 Prog2 version=1.0.0.25 Compatible with core 1.0.0.19 and base 1.0.0.24, Provision Counter=3
+All partitions look ok
+core base prog are compatible
+core2 base2 prog2 are compatible
+Selecting core2, base2 and prog2.
+## Booting kernel from Legacy Image at c8800000 ...
+   Image Name:   Linux-3.4.20-rt31-dvf-v1.2.6.1-r
+   Image Type:   ARM Linux Kernel Image (uncompressed)
+   Data Size:    1012088 Bytes = 988.4 KiB
+   Load Address: c8008000
+   Entry Point:  c8008000
+   Verifying Checksum ... OK
+## Flattened Device Tree blob at c8c00000
+   Booting using the fdt blob at 0xc8c00000
+   Loading Kernel Image ... OK
+OK
+   Loading Device Tree to c9d2c000, end c9d337fd ... OK
+
+Starting kernel ...
+
+Uncompressing Linux... done, booting the kernel.
+[    0.000000] Booting Linux on physical CPU 0
+[    0.000000] Linux version 3.4.20-rt31-dvf-v1.2.6.1-rc2 (root@bmathew-desktopII) (gcc version 4.6.4 20120303 (prerelease) (GCC) ) #168 PREEMPT Fri Aug 7 :38:40 CDT 2015
+[    0.000000] CPU: ARM926EJ-S [41069265] revision 5 (ARMv5TEJ), cr=00053177
+[    0.000000] CPU: VIVT data cache, VIVT instruction cache
+[    0.000000] Machine: DSPG DVF99, model: DVF9918 on EVB
+[    0.000000] calling do_early_param gxp_console 0
+[    0.000000] calling do_early_param root /dev/mtdblock7
+[    0.000000] calling do_early_param bootpartition 1
+[    0.000000] calling do_early_param mtdparts qspi:16k(bootastic),48k(factory),64k(nvram),256k(uboot2),1280k(core2),1280k(core),3072k(base2),3072k(base),34k(prog2),3324k(prog),128k(lang2),128k(lang),128k(oem),8k(uboot_env),-(uboot)
+[    0.000000] Memory policy: ECC disabled, Data cache writeback
+[    0.000000] Built 1 zonelists in Zone order, mobility grouping off.  Total pages: 7360
+[    0.000000] Kernel command line: gxp_console=0 root=/dev/mtdblock7 bootpartition=1 mtdparts=qspi:16k(bootastic),48k(factory),64k(nvram),256k(uboot2),128(core2),1280k(core),3072k(base2),3072k(base),3324k(prog2),3324k(prog),128k(lang2),128k(lang),128k(oem),8k(uboot_env),-(uboot)
+[    0.000000] PID hash table entries: 128 (order: -3, 512 bytes)
+[    0.000000] Dentry cache hash table entries: 4096 (order: 2, 16384 bytes)
+[    0.000000] Inode-cache hash table entries: 2048 (order: 1, 8192 bytes)
+[    0.000000] Memory: 26MB 3MB = 29MB total
+[    0.000000] Memory: 26484k/26484k available, 6284k reserved, 0K highmem
+[    0.000000] Virtual kernel memory layout:
+[    0.000000]     vector  : 0xffff0000 - 0xffff1000   (   4 kB)
+[    0.000000]     fixmap  : 0xfff00000 - 0xfffe0000   ( 896 kB)
+[    0.000000]     vmalloc : 0xd2800000 - 0xff000000   ( 712 MB)
+[    0.000000]     lowmem  : 0xd0000000 - 0xd2000000   (  32 MB)
+[    0.000000]     modules : 0xcf000000 - 0xd0000000   (  16 MB)
+[    0.000000]       .text : 0xd0008000 - 0xd0260f64   (2404 kB)
+[    0.000000]       .init : 0xd0261000 - 0xd027a000   ( 100 kB)
+[    0.000000]       .data : 0xd027a000 - 0xd02927e0   (  98 kB)
+[    0.000000]        .bss : 0xd0292804 - 0xd02c6dd8   ( 210 kB)
+[    0.000000] SLUB: Genslabs=13, HWalign=32, Order=0-3, MinObjects=0, CPUs=1, Nodes=1
+[    0.000000] NR_IRQS:16 nr_irqs:16 16
+[    0.000000] sched_clock: 32 bits at 1000kHz, resolution 1000ns, wraps every 4294967ms
+[    0.000051] Calibrating delay loop... 199.06 BogoMIPS (lpj=995328)
+[    0.069978] pid_max: default: 4096 minimum: 301
+[    0.070345] Mount-cache hash table entries: 512
+[    0.071992] CPU: Testing write buffer coherency: ok
+[    0.072955] Setting up static identity map for 0xc81c6fc0 - 0xc81c7018
+[    0.075091] devtmpfs: initialized
+[    0.076803] dummy:
+[    0.077257] NET: Registered protocol family 16
+[    0.092792] bio: create slab <bio-0> at 0
+[    0.094636] gpiochip_add: registered GPIOs 0 to 159 on device: gpio-dspg
+[    0.094695] gpio-dspg 5000000.gpio-controller: 5 banks
+[    0.095471] 3v3: 3300 mV
+[    0.097354] spi-dspg-dcx 5e00000.spi: master is unqueued, this is deprecated
+[    0.100890] Switching to clocksource dspg-rtc
+[    0.105408] NET: Registered protocol family 2
+[    0.106081] IP route cache hash table entries: 1024 (order: 0, 4096 bytes)
+[    0.107247] TCP established hash table entries: 1024 (order: 1, 8192 bytes)
+[    0.107350] TCP bind hash table entries: 1024 (order: 0, 4096 bytes)
+[    0.107419] TCP: Hash tables configured (established 1024 bind 1024)
+[    0.107449] TCP: reno registered
+[    0.108084] NET: Registered protocol family 1
+[    0.108727] reset_button: valid
+[    0.130909] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[    0.131195] msgmni has been set to 51
+[    0.135683] io scheduler noop registered
+[    0.135729] io scheduler deadline registered (default)
+[    0.136122] LED_PHONE1: valid
+[    0.136176] LED_PHONE2: valid
+[    0.136205] LED_WAN: valid
+[    0.136234] LED_RJ45: valid
+[    0.137512] spi_dev[0] = 0xd1025200
+[    0.137553] ptr_si3217x[0] = 0xd1fd8a00
+[    0.137629] dvf_si32178_spi si3217x-daa.0: successfully registered
+[    0.138719] 5a00000.serial: ttyS0 at MMIO 0x5a00000 (irq = 38) is a DSPG_UART
+[    0.518247] console [ttyS0] enabled
+[    0.522822] 5b00000.serial: ttyS1 at MMIO 0x5b00000 (irq = 39) is a DSPG_UART
+[    0.532809] <<<-- dvf9a_probe
+[    0.538764] dvf9a 6300000.dvf9a: successfully registered (DVF9A version 2)
+[    0.545969] --> dvf9a_probe
+[    0.550307] Setting QSPI Frequency: 33 MHz
+[    0.555036] CS0: jedecid: 0xc84018 extid: 0xc840
+[    0.560575] 15 cmdlinepart partitions found on MTD device qspi
+[    0.566590] Creating 15 MTD partitions on "qspi":
+[    0.571451] 0x000000000000-0x000000004000 : "bootastic"
+[    0.579515] 0x000000004000-0x000000010000 : "factory"
+[    0.587454] 0x000000010000-0x000000020000 : "nvram"
+[    0.595137] 0x000000020000-0x000000060000 : "uboot2"
+[    0.603016] 0x000000060000-0x0000001a0000 : "core2"
+[    0.610689] 0x0000001a0000-0x0000002e0000 : "core"
+[    0.618386] 0x0000002e0000-0x0000005e0000 : "base2"
+[    0.626242] 0x0000005e0000-0x0000008e0000 : "base"
+[    0.634054] 0x0000008e0000-0x000000c1f000 : "prog2"
+[    0.641851] 0x000000c1f000-0x000000f5e000 : "prog"
+[    0.649366] 0x000000f5e000-0x000000f7e000 : "lang2"
+[    0.656974] 0x000000f7e000-0x000000f9e000 : "lang"
+[    0.664650] 0x000000f9e000-0x000000fbe000 : "oem"
+[    0.672369] 0x000000fbe000-0x000000fc0000 : "uboot_env"
+[    0.680216] 0x000000fc0000-0x000001000000 : "uboot"
+[    0.687962] Setting QSPI Frequency: 50 MHz
+[    0.692311] dspg-qspic 5500000.qspic: cs0:qspi
+[    0.696838] CS1: jedecid: 0x000000 extid: 0x0000
+[    0.701582] CS1: jedecid: 0x000888 extid: 0x8888
+[    0.708305] Fixed MDIO Bus: probed
+[    0.712694] stmmac - user ID: 0x20, Synopsys ID: 0x37
+[    0.717793]  DMA HW capability register supported
+[    0.722543]  Normal descriptors
+[    0.725849]  RX Checksum Offload Engine supported
+[    0.730619]  TX Checksum insertion supported
+[    0.735018]  Wake-Up On Lan supported
+[    0.751140] stmmac: probed
+[    0.755209] eth0: PHY ID 00221561 at 0 IRQ POLL (stmmac-0:00) active
+[    0.762162] NET: Registered protocol family 40
+[    0.766907] coma-dvf9a dvf9a-coma.14: successfully registered
+[    0.773709] coma-sharedmem sharedmem.2: successfully registered
+[    0.782559] dspg-crypto 6c00000.secure: DSPG cryptographic security module (revision 5/0)
+[    0.793675] Header fail ( 0 0 )
+[    0.797373] Header fail ( 1 0 )
+[    0.801277] Header fail ( 2 0 )
+[    0.804958] Header fail ( 3 0 )
+[    0.808620] Header fail ( 4 0 )
+[    0.812367] Header fail ( 5 0 )
+[    0.816036] Header fail ( 6 0 )
+[    0.819700] Header fail ( 7 0 )
+[    0.822870] No valid NVRAM in flash.
+[    0.826642] NVRAM Driver Initialized
+[    0.831359] TCP: bic registered
+[    0.834507] NET: Registered protocol family 17
+[    0.839701] dvf-pm pm.0: idle driver not registered: -19
+[    0.846990] registered taskstats version 1
+[    0.857680] VFS: Mounted root (squashfs filesystem) readonly on device 31:7.
+[    0.874165] devtmpfs: mounted
+[    0.877803] Freeing init memory: 100K
+init started: BusyBox v1.15.3 (2015-02-06 14:23:20 CST)
+starting pid 50, tty '': '/etc/rc.d/rc.sysinit'
+Mounting file systems...
+*** Flash Boot ***
+Info: Prog volume mounted
+mount: mounting /dev/mtdblock11 on /lang failed: Invalid argument
+Warning: Localization partition mount failed
+[    2.504696] password not set
+cat: read error: Invalid argument
+[    2.573138] xml_key not set
+cat: read error: Invalid argument
+[    2.640926] hash not set
+cat: read error: Invalid argument
+Loading nvram defaults
+Loading nvdefault from /etc/default_values
+[    3.141113] LED_HT: Turning all(4) LEDs ON/OFF
+Pvalue validation server started. Socket name is /tmp/.pvalue_validation
+Starting HT8XX LED Pattern driver ...
+[    3.941996] LED Pattern control for HT802 (Ver 1.0, Compiled on Dec 15 2014, 15:46:46, running every 250ms)
+/
+Prepare conf
+Loading custom certificate and private key
+Default ip_config = 0
+Setting Hostname: HT8XX
+[    6.421594] eth0: device MAC address 00:0b:82:ae:9c:5b
+[    6.439777]  No MAC Management Counters available
+Starting DHCP Client ....
+deconfig dhcpc
+[    8.421373] PHY: stmmac-0:00 - Link is Up - 100/Full
+renew|bound dhcpc
+deleting routers
+adding dns 192.168.1.1
+adding dns 1.1.1.1
+Start PRE gs_ata Init scripts
+[   16.883476] css 8200000.css: loading DVF99 CSS image
+[   16.888531] css 8200000.css: MD5 sum of ELF file: 0xCEB2C0C1E43FE9A1B91CB07D141C5986
+[   16.971948] css 8200000.css: successfully loaded CSS firmware
+[   17.117598] voice: character device initialized (major=253)
+Starting HT8XX SLIC BSP driver...
+[   17.267615] SiLabs BSP driver, version 1.0.0, Compiled on Oct 21 2014, 17:52:05 for Linux kernel 3.4.20-rt31-dvf-v1.2.6.1-rc2
+calling get_si3217x_priv reutrn spi_dev[0] = 0xd1fd8a00
+[   17.294704] ptr_si3217x_priv: d1fd8a00, spi_dev: d1025200
+[   17.302422] fxs-reset-0 149
+[   17.305699] local_int_data[0].int_gpio/irq = 16/46
+[   17.310652] local_int_data[1].int_gpio/irq = -22/0
+[   17.315611] local_int_data[2].int_gpio/irq = -22/0
+[   17.320498] local_int_data[3].int_gpio/irq = -22/0
+Starting TAPI device driver...
+[   17.700887] IFX TAPI for HT7XX, version 4.0.19.0, Compiled on Aug  7 2015, 15:41:02 for Linux kernel 3.4.20-rt31-dvf-v1.2.6.1-rc2
+[   17.700933]
+[   17.722972] BUFF: Initial pool size set to 4000 bytes
+[   17.728510] BUFF: Incremental step size set to 4000 bytes
+[   17.734194] BUFF: Max expansion size set to 3145728 bytes
+[   17.739710] BUFF: initBuffer with size=4000, ts=42667402
+[   17.745185] BUFF: Remaining size for expansion is 3141728 bytes
+[   17.751294]
+[   17.751304] BUFF: Initial pool size set to 4600 bytes
+[   17.758032] BUFF: Incremental step size set to 4600 bytes
+[   17.763567] BUFF: Max expansion size set to 3145728 bytes
+[   17.769060] BUFF: initBuffer with size=4600, ts=42667432
+[   17.774500] BUFF: Remaining size for expansion is 3137128 bytes
+Starting silabs device driver...
+[   18.412373] IFX SiLabs device driver, version 7.2.9.0, Compiled on Aug  7 2015, 15:40:59 for Linux kernel 3.4.20-rt31-dvf-v1.2.6.1-rc2
+[   18.412415]
+Starting gs_ata...
+HT802  Program starting, compiled on Aug 11 2015 16:17:18
+[   22.411813]
+Found 1 SLIC devices with 2 channel and 0 DAA devices wtih 0 channel(s) and support for 3 REN per port [   22.413571] BSP HT8XX:
+Commit: ( next_block = 0, next_part = 0, next_id = 1 )
+[   22.442344] HW assert Nuvoton chip Reset pin
+[   22.446785] Erasing Nvram Block: 00000000 00002000
+[   22.451785] BSP HT8XX: HW de-assert Nuvoton chip Reset pin
+APP: fd_ch[0/2]=/dev/fxs00
+[   22.463785] NUV_GET_HOST_ACCESS for Nuvoton dev 0 irq=46 *spi=0xd1025200
+[   22.480063] ht_int_connect irq = 46
+[   22.483556] BSP HT8XX: IRQ request 46
+[   22.487260]
+[   22.488903] ht_irqdisable = 46
+[   22.504213] Si3226x Channel = 0 using PCM slot = 0
+[   22.514013] SiVoice_SWInitChan (Ch = 0) Type = 28
+[   22.520023] ProSLIC_VerifyControlInterface ret = 20
+[   22.525150] Si3226x Channel = 1 using PCM slot = 1
+[   22.530059] SiVoice_SWInitChan (Ch = 1) Type = 28
+[   22.540204] Start TAPI_LL_Phone_Init pDev->nDevState = 00000020
+[   22.546638] Si3226x: Si3226x_Init_MultiBOM for DCDC: LCQCUK.
+[   22.552549] SiLabs SLIC calibration disabled
+[   22.556835] SiLabs Overwriting IRING limit 45 mA
+[   22.561624] SiLabs Overwriting RTACTH limit to 32 mA
+[   22.566671] SiLabs VBAT tracking is dissabled
+[   22.572185] Si3226x: Channel 0 : Type = PROSLIC
+[   22.577775] Si3226x: Channel 1 : Type = PROSLIC
+[   22.582982] Si3226x: Channel 0 : Chip Type 28
+[   22.587436] Si3226x: Channel 0 : Chip Rev 3
+[   22.592294] Si3226x: Channel 1 : Chip Type 28
+[   22.596754] Si3226x: Channel 1 : Chip Rev 3
+[   22.603203] Si3226x: loading patch: 12062012
+[   23.275410] Si3226x: loading patch: 12062012
+[   24.335510] Si3226x: VBAT @ 50ms = 57.434 v (Vbath = = 59.985 v)
+[   24.401050] Si3226x: VBAT Up = 57.434 v
+[   24.404901] Si3226x: VBAT Up = 57.434 v
+[   24.485544] Si3226x: VBAT @ 50ms = 58.692 v (Vbath = = 59.985 v)
+[   24.551047] Si3226x: VBAT Up = 58.901 v
+[   24.554898] Si3226x: VBAT Up = 58.901 v
+[   25.289186] Si3226x: PCMStart
+[   25.294298] Si3226x: PCMStart
+[   25.310138] LOAD: cal_results1 = 29550182, cal_results2 = 31260672, cal_results3 = 1055129, cal_results4 = 937164
+[   25.320727] Setting line_polarity_invert = 1
+[   25.325144] Si3226x: Setting DC Feeding preset 0 on channel 0
+[   25.631875]  ALM: Current Linefeed state already set to 1!
+APP: fd_ch[1/2]=/dev/fxs01
+[   25.640862] Start TAPI_LL_Phone_Init pDev->nDevState = 0000E860
+[   25.649277] VINETIC_Basic_VoIPConf Dev(0) Ch(1) cf055428
+[   25.713903] Si3226x: PCMStart
+[   25.718918] Si3226x: PCMStart
+[   25.734624] LOAD: cal_results1 = 29550182, cal_results2 = 31260672, cal_results3 = 1055129, cal_results4 = 937164
+[   25.745209] Setting line_polarity_invert = 1
+[   25.749502] Si3226x: Setting DC Feeding preset 0 on channel 1
+[   26.051712]  ALM: Current Linefeed state already set to 1!
+[   26.087600] ALM: RING FREQ: Dev/Ch (0/0) Ring frequency set to 20 Hz
+[   26.171221] ALM: RING FREQ: Dev/Ch (0/1) Ring frequency set to 20 Hz
+lib_dua_init
+css_log_task
+lib_dua_init dua_init returns 0
+p_dua_InitRmAmReq: enMode=5 real_mode=0  arm_mode=0
+p_dua_InitRmAmReq: return 0
+lib_dua_init: p_dua_InitRmAmReq returns 0
+dua_coma_sync start
+dua_coma_sync start
+dua_coma_sync start
+dua_coma_sync start
+dua_coma_sync start
+lib_dua_init: dua_ep.fxs[0]=512 p_dua_UnitAllocateReq returns =0
+dua_coma_sync start
+lib_dua_init: dua_ep.fxs[0]= 512 p_dua_UnitSetReq returns = 0
+dua_coma_sync start
+dua_coma_sync start
+dua_coma_sync start
+lib_dua_init: dua_ep.fxs[0] = 512 dua_ep.conn[0] = 0 p_dua_UnitConnectReq returns = 0
+dua_coma_sync start
+lib_dua_init: dua_ep.fxs[1]=513 p_dua_UnitAllocateReq returns =0
+dua_coma_sync start
+lib_dua_init: dua_ep.fxs[1]= 513 p_dua_UnitSetReq returns = 0
+dua_coma_sync start
+dua_coma_sync start
+dua_coma_sync start
+lib_dua_init: dua_ep.fxs[1] = 513 dua_ep.conn[1] = 1 p_dua_UnitConnectReq returns = 0
+dua_coma_sync start
+dua_coma_sync start
+dua_set_voip_mode: dua_ep.voip[0]=0 p_dua_UnitSetReq returns = 0
+lib_dua_init: dua_ep.voip[0]=0 p_dua_UnitAllocateReq returns = 0
+lib_dua_init: dua_ep.voip[0] = 0 dua_ep.conn[0] = 0 p_dua_UnitConnectReq returns = 0
+dua_coma_sync start
+dua_coma_sync start
+dua_coma_sync start
+dua_set_voip_mode: dua_ep.voip[1]=1 p_dua_UnitSetReq returns = 0
+lib_dua_init: dua_ep.voip[1]=1 p_dua_UnitAllocateReq returns = 0
+lib_dua_init: dua_ep.voip[1] = 1 dua_ep.conn[0] = 0 p_dua_UnitConnectReq returns = 0
+dua_coma_sync start
+dua_coma_sync start
+dua_coma_sync start
+dua_set_voip_mode: dua_ep.voip[2]=2 p_dua_UnitSetReq returns = 0
+lib_dua_init: dua_ep.voip[2]=2 p_dua_UnitAllocateReq returns = 0
+lib_dua_init: dua_ep.voip[2] = 2 dua_ep.conn[1] = 1 p_dua_UnitConnectReq returns =
+                                                                                  Set HTML language to default (English)
+Event notify received, pvalue :342a changed
+Event notify received, pvalue :Registered changed
+Event notify received, pvalue :Not Registered changed
+Event notify received, pvalue :Off Hook changed
+Event notify received, pvalue :On Hook changed
+ app_ses_id=2, msg_id=1, ses_idx=1, Status=1, err_code=0, data_len=0
+RTPAPP: rtp_app_send_resp():340: RTP-APP: rtp_app_send_resp(): app_ses_id=2, msg-id=1, ses_idx=1, status=1, erro_code=0
+
+RTPAPP: rtp_app_proc_msgs_noproc():1923: RTP-APP: RTP_APP_REGISTER message processed - 2
+
+ Created the COMA Service
+rtp_app_register: done
+dua_alloc_fxs: dua_ep.fxs[0]=512 p_dua_UnitAllocateReq returns =0
+dua_set_fxs_mode: dua_ep.fxs[0]= 512 p_dua_UnitSetReq returns = 0
+dua_configure_fxs: Enter
+dua_configure_fxs: Exit
+dua_alloc_fxs: dua_ep.fxs[1]=513 p_dua_UnitAllocateReq returns =0
+dua_set_fxs_mode: dua_ep.fxs[1]= 513 p_dua_UnitSetReq returns = 0
+dua_configure_fxs: Enter
+dua_configure_fxs: Exit
+dua_set_fxs_tdm: Enter
+Event notify received, pvalue :Busy changed
+dua_coma_sync start
+dua_set_fxs_tdm: sizeof(TDM_ASSIGNMENT_FXS) = 156, TDM assignment done
+tdm_open_fxs
+Move TDM ownership to CSS
+chan_init:Exit
+Event notify received, pvalue :4921 changed
+Event notify received, pvalue :In Use changed
+Event notify received, pvalue :Idle changed
+Event notify received, pvalue :Ring changed
+Event notify received, pvalue :Ring Back changed
+Event notify received, pvalue :Yes changed
+Event notify received, pvalue :No changed
+Event notify received, pvalue :Disabled changed
+Event notify received, pvalue :Enabled changed
+Event notify received, pvalue :Open Internet changed
+Event notify received, pvalue :4922 changed
+Event notify received, pvalue :Full Cone NAT changed
+[   29.361682] Si3226x: EnableCID ch = 0
+[   29.392661] Si3226x: EnableCID ch = 1
+Event notify received, pvalue :Restricted Cone NAT changed
+Event notify received, pvalue :Port Restricted Cone NAT changed
+Event notify received, pvalue :Symmetric NAT changed
+Event notify received, pvalue :Symmetric UDP changed
+Event notify received, pvalue :UDP Blocked changed
+Event notify received, pvalue :Unknown NAT changed
+Event notify received, pvalue :Unknown changed
+Starting HTTP Server ....
+[   29.861904] Si3226x: DisableCID ch = 0
+[   29.901911] Si3226x: DisableCID ch = 1
+Event notify received, pvalue :80 changed
+Event notify received, pvalue :gs_ata_inited changed
+will start provision after gs_atalater
+
+Please press Enter to activate this console. partition bootastic (0x292d0):
+        .upgrade.enable = 0
+        .upgrade.selected = 0
+partition factory (0x29348):
+        .upgrade.enable = 0
+        .upgrade.selected = 0
+partition nvram (0x293c0):
+        .upgrade.enable = 0
+        .upgrade.selected = 0
+partition uboot (0x29438):
+        .upgrade.enable = 1
+        .upgrade.selected = 0
+        .packed_named = ht802boot.bin
+        .upgrade.offline = 0
+        .mtd.device_name = /dev/mtd14
+        .upgrade.partition = 0x294b0
+partition uboot2 (0x294b0):
+        .upgrade.enable = 1
+        .upgrade.selected = 1
+        .packed_named = ht802boot.bin
+        .upgrade.offline = 0
+        .mtd.device_name = /dev/mtd3
+        .upgrade.partition = (nil)
+        .upgrade.backup.yes = 1
+        .upgrade.backup[   33.608425] Commit: ( next_block = 1, next_part = 0, next_id = 2 )
+.name = uboot
+        .upgrade.backup.partition = 0x29438
+        .ubi.enable = 0
+partition core (0x29528):
+        .upgrade.enable = 1
+        .upgrade.selected = 0
+        .packed_named = ht802core.bin
+        .upgrade.offline = 0
+        .mtd.device_name = /dev/mtd5
+        .upgrade.partition = 0x295a0
+partition core2 (0x295a0):
+        .upgrade.enable = 1
+        .upgrade.selected = 1
+        .packed_named = ht802core.bin
+        .upgrade.offline[   33.648766] Erasing Nvram Block: 00002000 00002000
+ = 0
+        .mtd.device_name = /dev/mtd4
+        .upgrade.partition = (nil)
+        .upgrade.backup.yes = 1
+        .upgrade.backup.name = core
+        .upgrade.backup.partition = 0x29528
+        .ubi.enable = 0
+partition base (0x29618):
+        .upgrade.enable = 1
+        .upgrade.selected = 0
+        .packed_named = ht802base.bin
+        .upgrade.offline = 0
+        .mtd.device_name = /dev/mtd7
+        .upgrade.partition = 0x29690
+partition base2 (0x29690):
+        .upgrade.enable = 1
+        .upgrade.selected = 1
+        .packed_named = ht802base.bin
+        .upgrade.offline = 0
+        .mtd.device_name = /dev/mtd6
+        .upgrade.partition = (nil)
+        .upgrade.backup.yes = 1
+        .upgrade.backup.name = base
+        .upgrade.backup.partition = 0x29618
+        .ubi.enable = 0
+partition prog (0x29708):
+        .upgrade.enable = 1
+        .upgrade.selected = 0
+        .packed_named = ht802prog.bin
+        .upgrade.offline = 0
+        .mtd.device_name = /dev/mtd9
+        .upgrade.partition = 0x29780
+partition prog2 (0x29780):
+        .upgrade.enable = 1
+        .upgrade.selected = 1
+        .packed_named = ht802prog.bin
+        .upgrade.offline = 0
+        .mtd.device_name = /dev/mtd8
+        .upgrade.partition = (nil)
+        .upgrade.backup.yes = 1
+        .upgrade.backup.name = prog
+        .upgrade.backup.partition = 0x29708
+        .ubi.enable = 0
+partition oem (0x297f8):
+        .upgrade.enable = 0
+        .upgrade.selected = 0
+partition lang (0x29870):
+        .upgrade.enable = 0
+        .upgrade.selected = 0
+partition lang2 (0x298e8):
+        .upgrade.enable = 0
+        .upgrade.selected = 0
+Grandstream Provision ARCH=dvf9917 PLATFORM=ht
+Compiled on Aug  6 2015 17:12:36
+Provision is running online
+Event notify received, pvalue provision_state changed
+Event notify received, pvalue nvram_commit changed
+Event notify received, pvalue :provision_status changed
+* Hostname was NOT found in DNS cache
+*   Trying 35.161.51.90...
+* Connected to www.gdms.cloud (35.161.51.90) port 443 (#0)
+* SSL connection using TLSv1.2 / ECDHE-RSA-AES256-GCM-SHA384
+* Server certificate:
+*        subject: C=US; ST=Massachusetts; L=Boston; O=Grandstream Networks, Inc.; CN=*.gdms.cloud
+*        start date: 2025-01-16 00:00:00 GMT
+*        expire date: 2026-02-16 23:59:59 GMT
+*        subjectAltName: www.gdms.cloud matched
+*        issuer: C=US; O=DigiCert Inc; CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1
+*        SSL certificate verify result: unable to get local issuer certificate (20), continuing anyway.
+> GET /preset/cfg000b82ae9c5b HTTP/1.1
+User-Agent: HT802 000b82ae9c5b 1.0.0.25 cfg000b82ae9c5b.xml
+Host: www.gdms.cloud
+Accept: */*
+
+< HTTP/1.1 200 OK
+* Server nginx/1.22.1 is not blacklisted
+< Server: nginx/1.22.1
+< Date: Tue, 19 Aug 2025 01:29:23 GMT
+< Content-Type: text/html; charset=utf-8
+< Content-Length: 2221
+< Last-Modified: Fri, 08 Aug 2025 02:53:57 GMT
+< Connection: keep-alive
+< ETag: "689566c5-8ad"
+< Cache-Control: no-cache, no-store
+< X-Frame-Options: SAMEORIGIN
+< Accept-Ranges: bytes
+<
+* Connection #0 to host www.gdms.cloud left intact
+Event notify received, pvalue :provision_status changed
+Event notify received, pvalue :provision_status changed
+Event notify received, pvalue :provision_status changed
+Event notify received, pvalue :provision_status changed
+* Hostname was NOT found in DNS cache
+*   Trying 35.161.51.90...
+* Connected to www.gdms.cloud (35.161.51.90) port 443 (#0)
+* SSL connection using TLSv1.2 / ECDHE-RSA-AES256-GCM-SHA384
+* Server certificate:
+*        subject: C=US; ST=Massachusetts; L=Boston; O=Grandstream Networks, Inc.; CN=*.gdms.cloud
+*        start date: 2025-01-16 00:00:00 GMT
+*        expire date: 2026-02-16 23:59:59 GMT
+*        subjectAltName: www.gdms.cloud matched
+*        issuer: C=US; O=DigiCert Inc; CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1
+*        SSL certificate verify result: unable to get local issuer certificate (20), continuing anyway.
+> GET /preset/cfg000b82ae9c5b.xml HTTP/1.1
+User-Agent: HT802 000b82ae9c5b 1.0.0.25 cfg000b82ae9c5b.xml
+Host: www.gdms.cloud
+Accept: */*
+
+< HTTP/1.1 200 OK
+* Server nginx/1.22.1 is not blacklisted
+< Server: nginx/1.22.1
+< Date: Tue, 19 Aug 2025 01:29:24 GMT
+< Content-Type: text/html; charset=utf-8
+< Content-Length: 2221
+< Last-Modified: Fri, 08 Aug 2025 02:53:57 GMT
+< Connection: keep-alive
+< ETag: "689566c5-8ad"
+< Cache-Control: no-cache, no-store
+< X-Frame-Options: SAMEORIGIN
+< Accept-Ranges: bytes
+<
+* Connection #0 to host www.gdms.cloud left intact
+Event notify received, pvalue :provision_status changed
+XML Parser error: expected = at /><link rel="preload" as="font" href="/static/fonts/Open-Sans-Semibold.woff2" type="font/woff2" crossorigin/><link rel="pread" as="font" href="/static/fonts/Open-Sans-Bold.woff2" type="font/woff2" crossorigin/><script>if(window.parent !== window) {window.stop()}</script><scriptefer="defer" src="/static/js/chunk-element-ui.14801b6d.js"></script><script defer="defer" src="/static/js/chunk-lodash.4a3dd706.js"></script><script defer=efer" src="/static/js/chunk-icons.24435a1e.js"></script><script defer="defer" src="/static/js/zh-json.5e92cdf9.js"></script><script defer="defer" src="/stac/js/en-json.03d85153.js"></script><script defer="defer" src="/static/js/chunk-vendors.b32b51f7.js"></script><script defer="defer" src="/static/js/app.6d5445.js"></script><link href="/static/css/app.dc07cff3.css" rel="stylesheet"></head><body><div id="app"></div></body><script>let langArray = ['zh-CN', 'es', e', 'fr', 'pt', 'vi', 'ar', 'da', 'it', 'he', 'el', 'fi', 'es-419', 'pt-BR', 'sr', 'ru', 'cs', 'pl', 'sk', 'tr', 'uk']
+                try {
+                        let lang = JSON.parse(localStorage.getItem('lang'))
+                        if (lang === null) {
+                                lang = navigator.language || navigator.browserLanguage
+                                if (lang !== 'zh-CN' && lang !== 'es-419' && lang !== 'pt-BR' && lang.indexOf('-') >= 0) {
+                                        lang = lang.split('-')[0]
+                                }
+                                if (lang === 'zh') {
+                                        lang = 'zh-CN'
+                                }
+                                lang = langArray.indexOf(lang) < 0 ? 'en' : lang
+                        }
+                        document.getElementsByTagName('html')[0].setAttribute('lang', lang)
+                } catch (e) {
+                        let lang = navigator.language || navigator.browserLanguage
+                        if (lang !== 'zh-CN' && lang !== 'es-419' && lang !== 'pt-BR' && lang.indexOf('-') >= 0) {
+                                lang = lang.split('-')[0]
+                        }
+                        if (lang === 'zh') {
+                                lang = 'zh-CN'
+                        }
+                        lang = langArray.indexOf(lang) < 0 ? 'en' : lang
+                        document.getElementsByTagName('html')[0].setAttribute('lang', lang)
+                }</script></html>
+Event notify received, pvalue :provision_status changed
+Event notify received, pvalue :provision_status changed
+Event notify received, pvalue :config_changed changed
+Event notify received, pvalue :provision_status changed
+net_debug - calloc 648 provision_source.c:722
+* Hostname was NOT found in DNS cache
+*   Trying 35.161.51.90...
+* Connected to www.gdms.cloud (35.161.51.90) port 443 (#0)
+* SSL connection using TLSv1.2 / ECDHE-RSA-AES256-GCM-SHA384
+* Server certificate:
+*        subject: C=US; ST=Massachusetts; L=Boston; O=Grandstream Networks, Inc.; CN=*.gdms.cloud
+*        start date: 2025-01-16 00:00:00 GMT
+*        expire date: 2026-02-16 23:59:59 GMT
+*        subjectAltName: www.gdms.cloud matched
+*        issuer: C=US; O=DigiCert Inc; CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1
+*        SSL certificate verify result: unable to get local issuer certificate (20), continuing anyway.
+> GET /preset/ht802fw.bin HTTP/1.1
+Range: bytes=0-647
+User-Agent: HT802 000b82ae9c5b 1.0.0.25 cfg000b82ae9c5b.xml
+Host: www.gdms.cloud
+Accept: */*
+
+< HTTP/1.1 206 Partial Content
+* Server nginx/1.22.1 is not blacklisted
+< Server: nginx/1.22.1
+< Date: Tue, 19 Aug 2025 01:29:26 GMT
+< Content-Type: text/html; charset=utf-8
+< Content-Length: 648
+< Last-Modified: Fri, 08 Aug 2025 02:53:57 GMT
+< Connection: keep-alive
+< ETag: "689566c5-8ad"
+< Cache-Control: no-cache, no-store
+< X-Frame-Options: SAMEORIGIN
+< Content-Range: bytes 0-647/2221
+<
+* Connection #0 to host www.gdms.cloud left intact
+cannot send telemetry message: No such file or directory
+Allocation ( arch-common.c:131 ): 328
+Allocation ( arch-common.c:911 ): 32
+Allocation ( arch-common.c:911 ): 32
+Allocation ( arch-common.c:911 ): 32
+Allocation ( arch-common.c:911 ): 32
+Allocation ( arch-common.c:911 ): 32
+Allocation ( arch-common.c:911 ): 32
+Allocation ( arch-common.c:911 ): 32
+Allocation ( arch-common.c:911 ): 32
+Allocation ( provision_source.c:167 ): 4148
+Allocation ( provision_source.c:440 ): 4
+Allocation ( crypto.c:72 ): 44
+Allocation ( provision_source.c:167 ): 4148
+Allocation ( provision_source.c:440 ): 4
+[   37.911486] Commit: ( next_block = 2, next_part = 0, next_id = 3 )
+Allocation ( provision_source.c:167 ): 4148
+Allocation ( provision_source.c:440 ): 4
+Total Allocation: 13084
+Event notify received, pvalue provision_state changed
+Event notify received, pvalue nvram_commit changed
+[   37.938588] Erasing Nvram Block: 00004000 00002000
+/dev/null 2>&1
+

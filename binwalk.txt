@@ -1,0 +1,325 @@
+Scan Time:     2025-08-18 20:21:55
+Target File:   /mnt/c/Users/austi/source/vonage/base.img
+MD5 Checksum:  f18ad32d31927c5b147f0a95580fe6a6
+Signatures:    411
+
+DECIMAL       HEXADECIMAL     DESCRIPTION
+--------------------------------------------------------------------------------
+
+WARNING: Symlink points outside of the extraction directory: /mnt/c/Users/austi/source/vonage/_base.img-1.extracted/squashfs-root/core -> /tmp/core; changing link target to /dev/null for security purposes.
+
+WARNING: Symlink points outside of the extraction directory: /mnt/c/Users/austi/source/vonage/_base.img-1.extracted/squashfs-root/etc/gxe50xx.pem -> /tmp/gxe50xx.pem; changing link target to /dev/null for security purposes.
+
+WARNING: Symlink points outside of the extraction directory: /mnt/c/Users/austi/source/vonage/_base.img-1.extracted/squashfs-root/etc/hosts -> /tmp/config/hosts; changing link target to /dev/null for security purposes.
+
+WARNING: Symlink points outside of the extraction directory: /mnt/c/Users/austi/source/vonage/_base.img-1.extracted/squashfs-root/etc/mtab -> /proc/2629/mounts; changing link target to /dev/null for security purposes.
+
+WARNING: Symlink points outside of the extraction directory: /mnt/c/Users/austi/source/vonage/_base.img-1.extracted/squashfs-root/etc/resolv.conf -> /tmp/resolv.conf; changing link target to /dev/null for security purposes.
+
+WARNING: Symlink points outside of the extraction directory: /mnt/c/Users/austi/source/vonage/_base.img-1.extracted/squashfs-root/etc/TZ -> /tmp/config/TZ; changing link target to /dev/null for security purposes.
+
+WARNING: Symlink points outside of the extraction directory: /mnt/c/Users/austi/source/vonage/_base.img-1.extracted/squashfs-root/lib/firmware -> /app/lib/firmware; changing link target to /dev/null for security purposes.
+
+WARNING: Symlink points outside of the extraction directory: /mnt/c/Users/austi/source/vonage/_base.img-1.extracted/squashfs-root-0/core -> /tmp/core; changing link target to /dev/null for security purposes.
+
+WARNING: Symlink points outside of the extraction directory: /mnt/c/Users/austi/source/vonage/_base.img-1.extracted/squashfs-root-0/etc/gxe50xx.pem -> /tmp/gxe50xx.pem; changing link target to /dev/null for security purposes.
+
+WARNING: Symlink points outside of the extraction directory: /mnt/c/Users/austi/source/vonage/_base.img-1.extracted/squashfs-root-0/etc/hosts -> /tmp/config/hosts; changing link target to /dev/null for security purposes.
+
+WARNING: Symlink points outside of the extraction directory: /mnt/c/Users/austi/source/vonage/_base.img-1.extracted/squashfs-root-0/etc/mtab -> /proc/2629/mounts; changing link target to /dev/null for security purposes.
+
+WARNING: Symlink points outside of the extraction directory: /mnt/c/Users/austi/source/vonage/_base.img-1.extracted/squashfs-root-0/etc/resolv.conf -> /tmp/resolv.conf; changing link target to /dev/null for security purposes.
+
+WARNING: Symlink points outside of the extraction directory: /mnt/c/Users/austi/source/vonage/_base.img-1.extracted/squashfs-root-0/etc/TZ -> /tmp/config/TZ; changing link target to /dev/null for security purposes.
+
+WARNING: Symlink points outside of the extraction directory: /mnt/c/Users/austi/source/vonage/_base.img-1.extracted/squashfs-root-0/lib/firmware -> /app/lib/firmware; changing link target to /dev/null for security purposes.
+512           0x200           Squashfs filesystem, little endian, version 4.0, compression:xz, size: 2390800 bytes, 346 inodes, blocksize: 131072 bytes, created: 2015-08-11 16:18:08
+
+
+Scan Time:     2025-08-18 20:22:03
+Target File:   /mnt/c/Users/austi/source/vonage/base2.img
+MD5 Checksum:  4a20c28bcba591dda40d136bad154116
+Signatures:    411
+
+DECIMAL       HEXADECIMAL     DESCRIPTION
+--------------------------------------------------------------------------------
+
+WARNING: Symlink points outside of the extraction directory: /mnt/c/Users/austi/source/vonage/_base2.img-1.extracted/squashfs-root/etc/mtab -> /proc/2629/mounts; changing link target to /dev/null for security purposes.
+
+WARNING: Symlink points outside of the extraction directory: /mnt/c/Users/austi/source/vonage/_base2.img-1.extracted/squashfs-root/lib/firmware -> /app/lib/firmware; changing link target to /dev/null for security purposes.
+
+WARNING: Symlink points outside of the extraction directory: /mnt/c/Users/austi/source/vonage/_base2.img-1.extracted/squashfs-root-0/etc/mtab -> /proc/2629/mounts; changing link target to /dev/null for security purposes.
+
+WARNING: Symlink points outside of the extraction directory: /mnt/c/Users/austi/source/vonage/_base2.img-1.extracted/squashfs-root-0/lib/firmware -> /app/lib/firmware; changing link target to /dev/null for security purposes.
+512           0x200           Squashfs filesystem, little endian, version 4.0, compression:xz, size: 2491012 bytes, 343 inodes, blocksize: 131072 bytes, created: 2015-07-30 22:44:04
+
+
+Scan Time:     2025-08-18 20:22:11
+Target File:   /mnt/c/Users/austi/source/vonage/core.img
+MD5 Checksum:  3f76925d3987d1b543385155638ed744
+Signatures:    411
+
+DECIMAL       HEXADECIMAL     DESCRIPTION
+--------------------------------------------------------------------------------
+512           0x200           uImage header, header size: 64 bytes, header CRC: 0xD6AC8F44, created: 2015-08-07 15:38:43, image size: 1012088 bytes, Data Address: 0xC8008000, Entry Point: 0xC8008000, data CRC: 0x10B39579, OS: Linux, CPU: ARM, image type: OS Kernel Image, compression type: none, image name: "Linux-3.4.20-rt31-dvf-v1.2.6.1-r"
+576           0x240           Linux kernel ARM boot executable zImage (little-endian)
+8242          0x2032          LZMA compressed data, properties: 0x5D, dictionary size: 33554432 bytes, uncompressed size: -1 bytes
+
+
+Scan Time:     2025-08-18 20:22:11
+Target File:   /mnt/c/Users/austi/source/vonage/core2.img
+MD5 Checksum:  bf9971cad5536d234d3e5a6b361b0a9b
+Signatures:    411
+
+DECIMAL       HEXADECIMAL     DESCRIPTION
+--------------------------------------------------------------------------------
+512           0x200           uImage header, header size: 64 bytes, header CRC: 0x170BBDA5, created: 2015-04-29 21:04:20, image size: 984296 bytes, Data Address: 0xC8008000, Entry Point: 0xC8008000, data CRC: 0x2210EE00, OS: Linux, CPU: ARM, image type: OS Kernel Image, compression type: none, image name: "Linux-3.4.20-rt31-dvf-v1.2.6.1-r"
+576           0x240           Linux kernel ARM boot executable zImage (little-endian)
+8238          0x202E          LZMA compressed data, properties: 0x5D, dictionary size: 67108864 bytes, uncompressed size: -1 bytes
+
+
+Scan Time:     2025-08-18 20:22:12
+Target File:   /mnt/c/Users/austi/source/vonage/fact-new.img
+MD5 Checksum:  cbf4b35f29ec74a0c014f8b20cdede88
+Signatures:    411
+
+DECIMAL       HEXADECIMAL     DESCRIPTION
+--------------------------------------------------------------------------------
+350           0x15E           PEM certificate
+1766          0x6E6           PEM RSA private key
+
+
+Scan Time:     2025-08-18 20:22:12
+Target File:   /mnt/c/Users/austi/source/vonage/factory.img
+MD5 Checksum:  1cab2ff82dd983ecd44b3e8eac28dabb
+Signatures:    411
+
+DECIMAL       HEXADECIMAL     DESCRIPTION
+--------------------------------------------------------------------------------
+442           0x1BA           PEM certificate
+1858          0x742           PEM RSA private key
+16384         0x4000          Flattened device tree, size: 18430 bytes, version: 17
+
+
+Scan Time:     2025-08-18 20:22:12
+Target File:   /mnt/c/Users/austi/source/vonage/lang.img
+MD5 Checksum:  41d2e2c0c0edfccf76fa1c3e38bc1cf2
+Signatures:    411
+
+DECIMAL       HEXADECIMAL     DESCRIPTION
+--------------------------------------------------------------------------------
+
+
+Scan Time:     2025-08-18 20:22:12
+Target File:   /mnt/c/Users/austi/source/vonage/lang2.img
+MD5 Checksum:  41d2e2c0c0edfccf76fa1c3e38bc1cf2
+Signatures:    411
+
+DECIMAL       HEXADECIMAL     DESCRIPTION
+--------------------------------------------------------------------------------
+
+
+Scan Time:     2025-08-18 20:22:12
+Target File:   /mnt/c/Users/austi/source/vonage/nvram.img
+MD5 Checksum:  6485809a6a57fcafe2ece031e6d3d045
+Signatures:    411
+
+DECIMAL       HEXADECIMAL     DESCRIPTION
+--------------------------------------------------------------------------------
+28            0x1C            Zlib compressed data, best compression
+8220          0x201C          Zlib compressed data, best compression
+16412         0x401C          Zlib compressed data, best compression
+24604         0x601C          Zlib compressed data, best compression
+32796         0x801C          Zlib compressed data, best compression
+40988         0xA01C          Zlib compressed data, best compression
+49180         0xC01C          Zlib compressed data, best compression
+57372         0xE01C          Zlib compressed data, best compression
+65513         0xFFE9          Unix path: /usr/bin/daemonize
+
+
+Scan Time:     2025-08-18 20:22:12
+Target File:   /mnt/c/Users/austi/source/vonage/oem.img
+MD5 Checksum:  41d2e2c0c0edfccf76fa1c3e38bc1cf2
+Signatures:    411
+
+DECIMAL       HEXADECIMAL     DESCRIPTION
+--------------------------------------------------------------------------------
+
+
+Scan Time:     2025-08-18 20:22:12
+Target File:   /mnt/c/Users/austi/source/vonage/prog.img
+MD5 Checksum:  946ad54b05e2ef3e34789ff62fe5264a
+Signatures:    411
+
+DECIMAL       HEXADECIMAL     DESCRIPTION
+--------------------------------------------------------------------------------
+
+WARNING: Symlink points outside of the extraction directory: /mnt/c/Users/austi/source/vonage/_prog.img-1.extracted/squashfs-root/web -> /tmp/web; changing link target to /dev/null for security purposes.
+
+WARNING: Symlink points outside of the extraction directory: /mnt/c/Users/austi/source/vonage/_prog.img-1.extracted/squashfs-root/www/kdump.txt -> /var/user/kdump.txt; changing link target to /dev/null for security purposes.
+512           0x200           Squashfs filesystem, little endian, version 4.0, compression:xz, size: 2273766 bytes, 115 inodes, blocksize: 131072 bytes, created: 2015-08-11 16:18:09
+
+
+Scan Time:     2025-08-18 20:22:13
+Target File:   /mnt/c/Users/austi/source/vonage/prog2.img
+MD5 Checksum:  ce0c6fc388704051b2e997b5c031586b
+Signatures:    411
+
+DECIMAL       HEXADECIMAL     DESCRIPTION
+--------------------------------------------------------------------------------
+
+WARNING: Symlink points outside of the extraction directory: /mnt/c/Users/austi/source/vonage/_prog2.img-1.extracted/squashfs-root/www/core -> /mnt/c/Users/austi/source/vonage/core; changing link target to /dev/null for security purposes.
+
+WARNING: Symlink points outside of the extraction directory: /mnt/c/Users/austi/source/vonage/_prog2.img-1.extracted/squashfs-root/www/core.gz -> /core.gz; changing link target to /dev/null for security purposes.
+
+WARNING: Symlink points outside of the extraction directory: /mnt/c/Users/austi/source/vonage/_prog2.img-1.extracted/squashfs-root/www/kdump.txt -> /var/user/kdump.txt; changing link target to /dev/null for security purposes.
+512           0x200           Squashfs filesystem, little endian, version 4.0, compression:xz, size: 2001082 bytes, 137 inodes, blocksize: 131072 bytes, created: 2015-07-30 22:44:05
+
+
+Scan Time:     2025-08-18 20:22:15
+Target File:   /mnt/c/Users/austi/source/vonage/uboot.img
+MD5 Checksum:  02bc32fef394721d882de97d3c78094c
+Signatures:    411
+
+DECIMAL       HEXADECIMAL     DESCRIPTION
+--------------------------------------------------------------------------------
+121865        0x1DC09         Certificate in DER format (x509 v3), header length: 4, sequence length: 1284
+121977        0x1DC79         Certificate in DER format (x509 v3), header length: 4, sequence length: 1288
+176316        0x2B0BC         CRC32 polynomial table, little endian
+
+
+Scan Time:     2025-08-18 20:22:15
+Target File:   /mnt/c/Users/austi/source/vonage/uboot2.img
+MD5 Checksum:  02bc32fef394721d882de97d3c78094c
+Signatures:    411
+
+DECIMAL       HEXADECIMAL     DESCRIPTION
+--------------------------------------------------------------------------------
+121865        0x1DC09         Certificate in DER format (x509 v3), header length: 4, sequence length: 1284
+121977        0x1DC79         Certificate in DER format (x509 v3), header length: 4, sequence length: 1288
+176316        0x2B0BC         CRC32 polynomial table, little endian
+
+
+Scan Time:     2025-08-18 20:22:15
+Target File:   /mnt/c/Users/austi/source/vonage/uboot_env.img
+MD5 Checksum:  84d04c9d6cc8ef35bf825d51a5277699
+Signatures:    411
+
+DECIMAL       HEXADECIMAL     DESCRIPTION
+--------------------------------------------------------------------------------
+
+
+Scan Time:     2025-08-18 20:22:15
+Target File:   /mnt/c/Users/austi/source/vonage/_core.img-1.extracted/2032
+MD5 Checksum:  1bef0dd71344da03a02639fc0cdd20e0
+Signatures:    411
+
+DECIMAL       HEXADECIMAL     DESCRIPTION
+--------------------------------------------------------------------------------
+987041        0xF0FA1         Certificate in DER format (x509 v3), header length: 4, sequence length: 1284
+987157        0xF1015         Certificate in DER format (x509 v3), header length: 4, sequence length: 1288
+1835115       0x1C006B        Linux kernel version 3.4.20
+2239792       0x222D30        xz compressed data
+2572288       0x274000        CRC32 polynomial table, little endian
+
+
+Scan Time:     2025-08-18 20:22:17
+Target File:   /mnt/c/Users/austi/source/vonage/_core2.img-1.extracted/202E
+MD5 Checksum:  21fd2ec0bb9b96a52d99b51aeaeacc58
+Signatures:    411
+
+DECIMAL       HEXADECIMAL     DESCRIPTION
+--------------------------------------------------------------------------------
+980001        0xEF421         Certificate in DER format (x509 v3), header length: 4, sequence length: 1284
+980117        0xEF495         Certificate in DER format (x509 v3), header length: 4, sequence length: 1288
+1814629       0x1BB065        Linux kernel version 3.4.20
+2187303       0x216027        xz compressed data
+2514944       0x266000        CRC32 polynomial table, little endian
+
+
+Scan Time:     2025-08-18 20:22:18
+Target File:   /mnt/c/Users/austi/source/vonage/_nvram.img-1.extracted/1C
+MD5 Checksum:  a82ae7954656fc170fd696262887b82b
+Signatures:    411
+
+DECIMAL       HEXADECIMAL     DESCRIPTION
+--------------------------------------------------------------------------------
+5063          0x13C7          PEM RSA private key
+6411          0x190B          PEM certificate
+
+
+Scan Time:     2025-08-18 20:22:18
+Target File:   /mnt/c/Users/austi/source/vonage/_nvram.img-1.extracted/201C
+MD5 Checksum:  fbf9136fd7bedd85aa63525f2440b3a4
+Signatures:    411
+
+DECIMAL       HEXADECIMAL     DESCRIPTION
+--------------------------------------------------------------------------------
+5209          0x1459          PEM RSA private key
+6545          0x1991          PEM certificate
+
+
+Scan Time:     2025-08-18 20:22:18
+Target File:   /mnt/c/Users/austi/source/vonage/_nvram.img-1.extracted/401C
+MD5 Checksum:  e3affd369dd51a8f61ce64eeb5d4df7d
+Signatures:    411
+
+DECIMAL       HEXADECIMAL     DESCRIPTION
+--------------------------------------------------------------------------------
+5189          0x1445          PEM RSA private key
+6537          0x1989          PEM certificate
+
+
+Scan Time:     2025-08-18 20:22:18
+Target File:   /mnt/c/Users/austi/source/vonage/_nvram.img-1.extracted/601C
+MD5 Checksum:  fbf9136fd7bedd85aa63525f2440b3a4
+Signatures:    411
+
+DECIMAL       HEXADECIMAL     DESCRIPTION
+--------------------------------------------------------------------------------
+5209          0x1459          PEM RSA private key
+6545          0x1991          PEM certificate
+
+
+Scan Time:     2025-08-18 20:22:18
+Target File:   /mnt/c/Users/austi/source/vonage/_nvram.img-1.extracted/801C
+MD5 Checksum:  834c2f2969c9de09c04da9aeeda1ce66
+Signatures:    411
+
+DECIMAL       HEXADECIMAL     DESCRIPTION
+--------------------------------------------------------------------------------
+5209          0x1459          PEM RSA private key
+6545          0x1991          PEM certificate
+
+
+Scan Time:     2025-08-18 20:22:18
+Target File:   /mnt/c/Users/austi/source/vonage/_nvram.img-1.extracted/A01C
+MD5 Checksum:  19db45fb2a41918184f5df36eb9826bc
+Signatures:    411
+
+DECIMAL       HEXADECIMAL     DESCRIPTION
+--------------------------------------------------------------------------------
+5189          0x1445          PEM RSA private key
+6537          0x1989          PEM certificate
+
+
+Scan Time:     2025-08-18 20:22:18
+Target File:   /mnt/c/Users/austi/source/vonage/_nvram.img-1.extracted/C01C
+MD5 Checksum:  4d3002f38b895d906f76c257176fd665
+Signatures:    411
+
+DECIMAL       HEXADECIMAL     DESCRIPTION
+--------------------------------------------------------------------------------
+5189          0x1445          PEM RSA private key
+6537          0x1989          PEM certificate
+
+
+Scan Time:     2025-08-18 20:22:18
+Target File:   /mnt/c/Users/austi/source/vonage/_nvram.img-1.extracted/E01C
+MD5 Checksum:  a554b12c515334928549f15c8633fc5f
+Signatures:    411
+
+DECIMAL       HEXADECIMAL     DESCRIPTION
+--------------------------------------------------------------------------------
+5209          0x1459          PEM RSA private key
+6545          0x1991          PEM certificate
